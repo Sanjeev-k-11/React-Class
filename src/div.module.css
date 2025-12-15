@@ -1,0 +1,39 @@
+.my{
+    color: black;
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    width: auto;
+    height: 250px;
+
+}
+
+.cls{
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: rgb(243, 237, 237);
+    width: 20px;
+    border-radius: 20%;
+    
+}
+
+.cls1{
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: rgb(178, 72, 72);
+    width: 20px;
+    border-radius: 20%;
+    
+}
+
+.cls2{
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: rgb(154, 191, 239);
+    width: 20px;
+    border-radius: 20%;
+    
+}

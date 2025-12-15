@@ -1,0 +1,11 @@
+//React me kisi value ko store karna jo re-render me lose na ho, aur update hone par re-render bhi na kare.
+
+
+//useRef is a special box that stores a value and keeps it even when the component re-renders.
+ 
+DOM References  = inputRef.current.focus() using 
+used to control DOM elements
+
+
+keeps value forever until component unmounts
+mutable values

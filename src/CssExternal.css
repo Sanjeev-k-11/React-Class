@@ -1,0 +1,7 @@
+.container{
+    color: brown;
+    background-color: aqua;
+    border: 2px dotted blue;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
